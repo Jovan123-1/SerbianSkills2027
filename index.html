@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="sr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/app.js" defer></script>
 </head>
+
 <body>
   <header>
     <h1>TaskFlow Lite</h1>
@@ -49,7 +51,9 @@
     <!-- Lista zadataka: kartice dodajete iz JavaScript-a u #task-list -->
     <section aria-label="Lista zadataka">
       <p id="load-error" role="alert" hidden>Zadaci nisu mogli da se učitaju.</p>
-      <div id="task-list" class="task-grid"></div>
+      <div id="task-list" class="task-grid">
+
+      </div>
       <div id="empty-state" hidden>
         <p>Nema zadataka koji odgovaraju zadatim kriterijumima</p>
         <button type="button" id="reset-filters">Poništi filtere</button>
@@ -96,4 +100,5 @@
     </section>
   </main>
 </body>
+
 </html>
