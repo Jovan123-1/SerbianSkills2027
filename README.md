@@ -25,6 +25,6 @@ Kratak opis projekta: Jednostavna, responzivna web aplikacija za pregled, pretra
 - Podrazumevani parametri u `api/db.php` su `127.0.0.1`, korisnik `root` i prazna lozinka (po potrebi prilagodite lokalnom okruženju, bez objavljivanja stvarnih lozinki).
 - Endpoint `api/add_task.php` prihvata isključivo `POST` zahteve u JSON formatu, validira podatke na serveru i upisuje nove zadatke preko PDO prepared statements.
 
-#napomena za commitove
+## Napomena za commitove
 
 -dok sam radio zaboravio sam da trebam da imam 4 commita pa sam naknadno vracao verzije fajlova i otprilike hvatao deo po deo pa je moguce da se negde ne slaze ceo kod Hvala na razumevanju.
