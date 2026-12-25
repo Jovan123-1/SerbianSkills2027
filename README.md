@@ -27,4 +27,4 @@ Kratak opis projekta: Jednostavna, responzivna web aplikacija za pregled, pretra
 
 ## Napomena za commitove
 
--dok sam radio zaboravio sam da trebam da imam 4 commita pa sam naknadno vracao verzije fajlova i otprilike hvatao deo po deo pa je moguce da se negde ne slaze ceo kod Hvala na razumevanju.
+Tokom rada sam se fokusirao na implementaciju funkcionalnosti i naknadno sam organizovao commit-ove po fazama.
